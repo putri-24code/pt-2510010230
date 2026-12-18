@@ -304,11 +304,10 @@ void urutkanMenurun(Mahasiswa daftar[], int jumlah) {
 
 void cetakPeringkat(const Mahasiswa daftar[], int jumlah) {
     // TODO 6: salin cetakPeringkat v0.8; npm[i] menjadi daftar[i].npm, dan seterusnya
-    cout << "\n=== Peringkat ===\n";
+    cout << "\n=== Peringkat Kelas ===\n";
     for (int i = 0; i < jumlah; i++) {
-        cout << right << setw(3) << i + 1 << ". " << left << setw(12) << daftar[i].npm
-             << setw(20) << daftar[i].nama << right << setw(7) << daftar[i].nilai_akhir
-             << "  " << daftar[i].huruf << "\n";
+        cout << right << setw(2) << i + 1 << ". " << daftar[i].npm << "  " << left << setw(20) << daftar[i].nama
+             << right << setw(7) << daftar[i].nilai_akhir << "  " << daftar[i].huruf << "\n";
     }
 }
 
