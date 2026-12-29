@@ -17,29 +17,19 @@ int main() {
 
     int jumlah_mahasiswa = 0;
     cout << "=== SiNilai v0.6 ===\n";
-    do {
-        cout << "Jumlah mahasiswa (paling sedikit 1): ";
-        cin >> jumlah_mahasiswa;
-    } 
-    while (cin.fail() || jumlah_mahasiswa < 1); {
-
-    if (cin.fail()) {
-        cin.clear();
-        cin.ignore(1000, '\n');
-
-        cout << "Itu bukan angka. ";
-    }
-    else {
-        cout << "Jumlah mahasiswa harus paling sedikit 1. ";
-    }
-
-    cout << "Coba lagi: ";
+    cout << "Jumlah mahasiswa (paling sedikit 1): ";
     cin >> jumlah_mahasiswa;
-}
-
-    // TODO 1: do-while di atas berputar tanpa henti kalau pengguna mengetik huruf (cin gagal, isi jadi 0).
-    //         Ganti dengan pola input_aman.cpp: baca sekali, lalu while (cin.fail() || jumlah_mahasiswa < 1)
-    //         { cin.clear(); cin.ignore(1000, '\n'); minta lagi; }.
+    while (cin.fail() || jumlah_mahasiswa < 1) {
+        if (cin.fail()) {
+            cin.clear();
+            cout << "Itu bukan angka. ";
+        } else {
+            cout << "Jumlah mahasiswa harus paling sedikit 1. ";
+        }
+        cin.ignore(1000, '\n');
+        cout << "Coba lagi: ";
+        cin >> jumlah_mahasiswa;
+    }
     cin.ignore(1000, '\n');   // buang Enter yang tersisa setelah angka, supaya getline nama tidak memungutnya
 
     cout << fixed << setprecision(2);
@@ -64,7 +54,7 @@ int main() {
 
         cout << "\n--- Mahasiswa ke-" << i << " dari " << jumlah_mahasiswa << " ---\n";
 
-         bool sah = false;
+        bool sah = false;
 
         do {
             cout << "Nama      : ";
@@ -100,10 +90,7 @@ int main() {
             }
 
         } while (!sah);
-        // TODO 2: bungkus pembacaan nama dengan do-while seperti validasi_nama.cpp: ulangi selama nama
-        //         kosong atau hanya spasi, atau mengandung angka. Periksa huruf per huruf dengan for.
 
-        // TODO 3: rapikan nama seperti rapikan_nama.cpp: huruf pertama tiap kata besar, sisanya kecil.
         int panjang_nama = nama.length();
 
         bool awal_kata = true;
@@ -129,7 +116,6 @@ int main() {
         getline(cin, npm);
         cout << "Kehadiran : ";
         cin >> kehadiran;
-        // TODO 4: tambahkan while (cin.fail() || kehadiran < 0 || kehadiran > 100) { clear; ignore; minta lagi; }
         while (cin.fail() || kehadiran < 0 || kehadiran > 100) {
 
             if (cin.fail()) {
