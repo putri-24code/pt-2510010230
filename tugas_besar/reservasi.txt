@@ -1,0 +1,8 @@
+Ruang Rapat A|20|2027-01-04|8|10|BEM Fakultas Teknologi Informasi|18
+Ruang Rapat A|20|2027-01-04|10|12|Himpunan Mahasiswa Informatika|15
+Ruang Rapat B|15|2027-01-04|13|15|Kelompok Studi Pemrograman|12
+Lab Komputer 1|30|2027-01-05|8|11|Kelas Pemrograman Terstruktur|30
+Lab Komputer 2|30|2027-01-05|13|16|UKM Robotika|22
+Aula Kampus|100|2027-01-06|9|12|Panitia Seminar Teknologi|90
+Lab Komputer 1|30|2027-01-07|14|16|Komunitas Desain Grafis|20
+Ruang Rapat B|15|2027-01-08|9|11|UKM Jurnalistik|10
